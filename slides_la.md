@@ -1,6 +1,6 @@
 ---
 layout      : presentation
-author      : so07 Naumann
+author      : so07
 title       : LA | Getting Started
 description : 
 footer      :
