@@ -23,10 +23,10 @@ reveal:
   ## The "normal" size of the presentation, aspect ratio will be preserved
   ## when the presentation is scaled to fit different resolutions. Can be
   ## specified using percentage units.
-  width: 1200
+  width: 1800
   height: 960
   ## Factor of the display size that should remain empty around the content
-  margin: 0.1
+  margin: 0.03
   ## Bounds for smallest/largest possible scale to apply to content
   minScale: 0.2
   maxScale: 1.5
@@ -62,7 +62,7 @@ reveal:
   ## number for the current slide. The function should take in a slide
   ## object and return an array with one string [slideNumber] or
   ## three strings [n1,delimiter,n2]. See #formatSlideNumber().
-  slideNumber: false
+  slideNumber: true
 
   ## Can be used to limit the contexts in which the slide number appears
   ## - "all":      Always show the slide number
