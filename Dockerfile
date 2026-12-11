@@ -1,11 +1,12 @@
-FROM jekyll/jekyll:4.2.0
+FROM ruby:3.1
 
 WORKDIR /app
+
+COPY Gemfile ./
+RUN bundle install
 
 COPY . ./
 
 EXPOSE 4000
 
-RUN jekyll build
-
-CMD ["jekyll", "serve"]
+CMD ["bundle", "exec", "jekyll", "serve", "--host", "0.0.0.0"]
