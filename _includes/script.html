@@ -27,6 +27,10 @@
       }
     },
     plugins: [ RevealZoom, RevealNotes, RevealSearch, RevealMarkdown, RevealHighlight, RevealMath]
+  }).then(() => {
+    // slides marked with <!-- .slide: class="auto-fragment" --> show each list item as a fragment
+    document.querySelectorAll('section.auto-fragment li').forEach(li => li.classList.add('fragment'));
+    Reveal.sync();
   });
 
   {% if site.slideNumber.format and site.slideNumber.format != "none" %}
